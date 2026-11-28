@@ -1,11 +1,14 @@
 # Biovencer Healthcare — Website Redesign Concept
 
-A modern responsive React + Vite concept redesign.
+Responsive React + Vite redesign concept for Biovencer Healthcare.
 
 ## Run locally
 ```bash
 npm install
 npm run dev
 ```
-
-This is an independent concept, not the official Biovencer website. Verify facts, certifications, images and contact details before deployment.
+## Build
+```bash
+npm run build
+```
+This is an independent concept, not the official website. Verify claims, certifications, product details, imagery rights, and contact information before public deployment.
